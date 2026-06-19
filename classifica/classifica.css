@@ -1,0 +1,55 @@
+body {
+  background-color: #2e0854 !important;
+  width: 100% !important;
+  height: 100vh !important;
+}
+
+h1 {
+  color: white !important;
+  background-color: #2e0854;
+  width: 100%;
+  text-align: center;
+}
+
+h1, .card-title{
+  color: #00ffff;
+  font-size: 50px;
+}
+
+body,
+div,
+.card {
+  background-color: #2e0854;
+  width: 100%;
+  text-align: center;
+}
+
+p {
+  color: white;
+}
+.card {
+  display: grid;
+  place-items: center;
+  height: 30vh;
+  background-color: #2e0854;
+  color: white;
+}
+
+#btnHome {
+  background-color: #198754;
+  border-color: #198754 !important;
+  color: white;
+  margin: auto;
+}
+
+#filtro {
+  max-width: 100%;
+  align-items: center;
+  justify-content: center;
+  margin: 0 auto;
+  padding: 0px 50px 0px 50px;
+  .div,
+  p {
+    font-size: 25px;
+  }
+}

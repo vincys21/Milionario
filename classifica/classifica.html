@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Classifica Quiz</title>
+    <link rel="stylesheet" href="classifica.css" />
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+      integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB"
+      crossorigin="anonymous"
+    />
+  </head>
+  <body>
+    <div class="card">
+      <h1 class="card-title mb-0">Classificaaa</h1>
+      <div id="filtro">
+        <p>Filtra per</p>
+        <select id="selectDifficolta" class="form-select mb-3 filtro" aria-label="Seleziona per quale difficoltà filtrare">
+            <option value="tutte">Tutte</option>
+            <option value="easy">Facile</option>
+            <option value="medium">Medio</option>
+            <option value="hard">Difficile</option>
+        </select>
+        <select id="selectCategoria" class="form-select mb-3 filtro" aria-label="Seleziona per quale categoria filtrare">
+            <option value="tutte" selected>Tutte</option>
+        </select>
+      </div>
+      <div class="card-body"></div>
+    </div>
+    <div class="container">
+      <button
+        id="btnHome"
+        class="btn btn-success mt-2 w-50 opzione"
+        onclick="Home()"
+      >
+        Torna alla home
+      </button>
+      <button
+        id="btnReset"
+        class="btn btn-danger mt-2 w-50"
+        onclick="resetClassifica()"
+      >
+        Elimina la classifica
+      </button>
+    </div>
+    <script src="classifica.js"></script>
+    <script
+      src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"
+      integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI"
+      crossorigin="anonymous"
+    ></script>
+  </body>
+</html>

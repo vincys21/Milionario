@@ -1,0 +1,102 @@
+.card {
+  display: grid;
+  place-items: center;
+  height: 30vh;
+}
+
+body #boxDomanda {
+  background-color: #2e0854;
+  color: white;
+  font-size: 30px;
+  border-color: #00ffff !important;
+  border: solid 5px;
+  border-radius: 0 0 20px 20px;
+  margin-bottom: 100px;
+}
+
+body {
+  background-color: #2e0854;
+  width: 100%;
+  height: 100vh;
+}
+
+.container {
+  text-align: center;
+}
+
+.opzione {
+  margin: 10px;
+  transition: all 0.2s ease;
+  border-color: #00ffff !important;
+  border: solid 2px;
+}
+
+.opzione:not(.selezionato) {
+  background-color: #050520;
+  color: #ffffff;
+}
+.selezionato {
+  background-color: #ff9900 !important;
+  color: white !important;
+  border-color: #c0c0c0 !important;
+  transform: scale(1.05);
+}
+
+#btnInviaRisposta {
+  position: relative;
+  left: 545px;
+  background-color: #00caca;
+  width: 30%;
+}
+
+#btnHome {
+  background-color: #198754;
+  border-color: #198754 !important;
+  color: white;
+  margin: auto;
+}
+
+p {
+  text-align: center;
+  margin: 10px 0px 0px 10px;
+}
+
+br{
+  color: white !important;
+}
+
+@keyframes lampeggioVerde {
+  0% {
+    background-color: #198754;
+    color: white;
+  }
+  50% {
+    background-color: white;
+    color: black;
+  }
+  100% {
+    background-color: #198754;
+    color: white;
+  }
+}
+@keyframes lampeggioRosso {
+  0% {
+    background-color: #dc3545;
+    color: white;
+  }
+  50% {
+    background-color: white;
+    color: black;
+  }
+  100% {
+    background-color: #dc3545;
+    color: white;
+  }
+}
+
+.corretto {
+  animation: lampeggioVerde 1s ease forwards;
+}
+.sbagliato {
+  animation: lampeggioRosso 1s ease forwards;
+}
